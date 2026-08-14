@@ -1,0 +1,6 @@
+{
+  "name": "PyaeWaMobile",
+  "description": "Offline Mobile POS & Inventory Management system with Barcode Scanner, Sales Checkout, Receipt Generation, CSV Import/Export, and Password Protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
